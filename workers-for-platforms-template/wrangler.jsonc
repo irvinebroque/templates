@@ -12,7 +12,17 @@
 	},
 	// Observability - enable logging for debugging
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"logs": {
+			"enabled": true
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05
+		},
+		"issues": {
+			"enabled": true
+		}
 	},
 	// Workers for Platforms dispatch namespace
 	// This is the core binding that enables multi-tenant Worker deployment

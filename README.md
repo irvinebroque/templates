@@ -6,6 +6,8 @@ Cloudflare Workers let you deploy serverless code instantly across the globe for
 
 There are two ways to start building with a template in this repository: the [Cloudflare dashboard](https://dash.cloudflare.com/) and [C3](https://developers.cloudflare.com/pages/get-started/c3/) (the `create-cloudflare` CLI).
 
+Templates with Worker code enable logs, traces, Issues, and source map uploads by default. Traces use 5% head sampling, not a spending cap. [Usage charges may apply](https://developers.cloudflare.com/workers/platform/pricing/). Adjust these settings in `wrangler.json` or `wrangler.jsonc` before deploying.
+
 ### Starting from the Dashboard
 
 After logging in or signing up through the [Cloudflare dashboard](https://dash.cloudflare.com/), open the [Workers templates page](https://dash.cloudflare.com/?to=/:account/workers-and-pages/templates) and select a template to get started with. From here, you can create a repository and deploy your first Worker without needing a local development environment.

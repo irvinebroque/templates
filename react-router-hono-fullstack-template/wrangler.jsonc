@@ -11,7 +11,17 @@
 		"VALUE_FROM_CLOUDFLARE": "Hello from Hono/CF"
 	},
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"logs": {
+			"enabled": true
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05
+		},
+		"issues": {
+			"enabled": true
+		}
 	},
 	/**
 	 * Smart Placement

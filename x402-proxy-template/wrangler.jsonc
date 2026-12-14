@@ -11,6 +11,16 @@
 	"compatibility_date": "2025-10-08",
 	"observability": {
 		"enabled": true,
+		"logs": {
+			"enabled": true,
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05,
+		},
+		"issues": {
+			"enabled": true,
+		},
 	},
 	"assets": {
 		"directory": "public",

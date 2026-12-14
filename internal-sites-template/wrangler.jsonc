@@ -9,7 +9,17 @@
 		"mode": "smart"
 	},
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"logs": {
+			"enabled": true
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05
+		},
+		"issues": {
+			"enabled": true
+		}
 	},
 	"dispatch_namespaces": [
 		{

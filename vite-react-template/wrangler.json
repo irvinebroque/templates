@@ -5,7 +5,17 @@
 	"compatibility_date": "2025-10-08",
 	"compatibility_flags": ["nodejs_compat"],
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"logs": {
+			"enabled": true
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05
+		},
+		"issues": {
+			"enabled": true
+		}
 	},
 	"upload_source_maps": true,
 	"assets": {

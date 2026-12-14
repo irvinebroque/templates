@@ -5,7 +5,17 @@
 	"main": "./workers/app.ts",
 	"upload_source_maps": true,
 	"observability": {
-		"enabled": true
+		"enabled": true,
+		"logs": {
+			"enabled": true
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.05
+		},
+		"issues": {
+			"enabled": true
+		}
 	},
 	"ai": {
 		"binding": "AI"
